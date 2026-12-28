@@ -12,9 +12,6 @@ Receipts that prove the tests actually ran, on the code that shipped. A "tests p
 
 </div>
 
-> Want all 5 rule sets (CLAUDE.md for Claude Code/Codex/Cursor), .env Read protection (settings.json), 15 one-job prompts, and a 10-minute install in one folder?<br>
-> Guides: [ccpackbyneil.vercel.app](https://ccpackbyneil.vercel.app/) · Pack ($12): [neilxbt.gumroad.com/l/claude-code-setup-pack](https://neilxbt.gumroad.com/l/claude-code-setup-pack)
-
 ## Install
 
 Paste this into your coding agent:
@@ -210,3 +207,6 @@ and a one-line install. Same shape as [seatbelt](https://github.com/codegobrrrr9
 ## License
 
 MIT. Star ⭐ if it caught a "tests pass" that wasn't.
+
+> Want all 5 rule sets (CLAUDE.md for Claude Code/Codex/Cursor), .env Read protection (settings.json), 15 one-job prompts, and a 10-minute install in one folder?<br>
+> Guides: [ccpackbyneil.vercel.app](https://ccpackbyneil.vercel.app/) · Pack ($12): [neilxbt.gumroad.com/l/claude-code-setup-pack](https://neilxbt.gumroad.com/l/claude-code-setup-pack)
